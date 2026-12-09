@@ -10,7 +10,6 @@ contact_client: Samira Ouardi
 localite: Saint-Denis (93)
 expertises:
   - diversification
-  - ess
 image: /assets/uploads/prospective-emploi-numerique-plaine-commune.jpg
 credit: Photo de Arif Riyanto sur Unsplash
 contexte: >-

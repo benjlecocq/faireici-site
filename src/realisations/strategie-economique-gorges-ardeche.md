@@ -11,7 +11,6 @@ localite: Vallon-Pont-d'Arc (07)
 partenaires: AID
 expertises:
   - diversification
-  - attractivite
 image: /assets/uploads/strategie-economique-gorges-ardeche.jpg
 credit: Photo de Sofia Asmi sur Pexels
 contexte: >-

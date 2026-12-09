@@ -10,7 +10,6 @@ localite: Embrun, Les Orres (05)
 partenaires: In Extenso
 expertises:
   - diversification
-  - attractivite
 image: /assets/serre-poncon-web.jpg
 contexte: >-
   Le territoire de la Communauté de Communes de Serre-Ponçon présente une

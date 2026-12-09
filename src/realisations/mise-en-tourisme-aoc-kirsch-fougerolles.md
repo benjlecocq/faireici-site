@@ -9,7 +9,6 @@ contact_client: Laura Grandmougin
 localite: Fougerolles-Saint-Valbert (70)
 partenaires: Penser Simple et un groupe d'étudiants de l'Université Lyon 2 (Master 2 GTDL)
 expertises:
-  - diversification
   - attractivite
 image: /assets/uploads/pnr_ballon_vosges.jpg
 contexte: >-

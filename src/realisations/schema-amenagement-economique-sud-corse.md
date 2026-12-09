@@ -9,8 +9,7 @@ contact_client: "Camille Roccaserra, Responsable Pôle Aménagement"
 localite: "Porto-Vecchio"
 partenaires: "A.I.D et Alpicité"
 expertises:
-  - diversification
-  - attractivite
+  - offre-accueil
 image: /assets/uploads/schema-amenagement-economique-sud-corse.jpg
 credit: "Photo de l'office du tourisme de Porto-Vecchio"
 contexte: |-

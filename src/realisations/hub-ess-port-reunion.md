@@ -8,7 +8,6 @@ budget: 19 550 €
 contact_client: Patrick Nativel
 localite: Le Port de la Réunion
 expertises:
-  - programmation
   - ess
 image: /assets/uploads/hub-ess-port-reunion.jpg
 credit: Photo de Ville du Port de la Réunion

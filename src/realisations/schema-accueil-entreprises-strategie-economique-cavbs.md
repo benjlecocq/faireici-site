@@ -11,7 +11,6 @@ localite: Villefranche-sur-Saône (69)
 partenaires: MODAAL
 expertises:
   - offre-accueil
-  - diversification
 image: /assets/uploads/zac-ip-cavbs.jpg
 credit: CAVBS - Perspective ZAC Ile Porte
 contexte: >-

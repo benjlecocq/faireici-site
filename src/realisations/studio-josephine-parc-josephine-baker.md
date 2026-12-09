@@ -9,7 +9,6 @@ budget: 4 400 € HT
 localite: Castelnaud-la-Chapelle (24)
 expertises:
   - programmation
-  - ess
 image: /assets/uploads/studio-josephine-parc-josephine-baker.jpg
 credit: Photo de Dordogne Libre
 contexte: >-

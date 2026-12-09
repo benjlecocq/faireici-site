@@ -8,7 +8,8 @@ budget: "46 775 € HT"
 contact_client: "Mathilde Metz"
 localite: "Barr (67)"
 partenaires: "Agence 360"
-expertises: ["programmation","offre-accueil"]
+expertises:
+  - programmation
 image: "/assets/barr.jpg"
 contexte: |-
   Dans le contexte de la revitalisation du quartier et du programme Petites Villes de Demain, la Ville de Barr souhaite reconvertir les bâtiments de la gare. Elle envisage d'en faire un nouveau lieu de vie et un pôle de services, en cohérence avec les évolutions récentes du quartier (réaménagement des espaces publics, création d'un pôle santé, station d'autopartage, etc.).

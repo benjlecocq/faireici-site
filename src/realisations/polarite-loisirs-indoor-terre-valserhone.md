@@ -9,7 +9,6 @@ contact_client: "Véronique Herbert"
 localite: "Valserhône (01)"
 partenaires: "AID Observatoire"
 expertises:
-  - attractivite
   - programmation
 image: /assets/uploads/polarite-loisirs-indoor-terre-valserhone.jpg
 credit: "Photo de Cottonbro Studio sur Pexels"

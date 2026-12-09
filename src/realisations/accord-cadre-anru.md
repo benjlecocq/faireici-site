@@ -12,7 +12,6 @@ partenaires: Groupement mené par Fair[e] Ici comprenant Intencité, Passagers d
   clé proactive, MMC, Gate C et PV2D (sous-traitants)
 expertises:
   - diversification
-  - attractivite
 image: /assets/uploads/accord-cadre-anru.jpg
 credit: Photo de Lukas S sur Unsplash
 contexte: >-

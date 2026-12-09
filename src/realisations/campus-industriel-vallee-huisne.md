@@ -10,7 +10,6 @@ contact_client: Cyril Leclerc, Responsable Développement Economique
 localite: Nogent-le-Rotrou (28), La Ferté-Bernard (72)
 partenaires: Modaal
 expertises:
-  - attractivite
   - programmation
 image: /assets/uploads/campus-industriel-vallee-huisne.jpg
 credit: Photo de CC Val au Perche

@@ -8,7 +8,8 @@ budget: "29 925 € HT"
 contact_client: "Alain Vaucelle - Chef de projet prospective, Plaine Commune"
 localite: "Saint-Denis (93)"
 partenaires: "Institut Paris Région"
-expertises: ["diversification","offre-accueil","attractivite"]
+expertises:
+  - diversification
 image: "/assets/plaine-commune.jpg"
 contexte: |-
   Le territoire de Plaine Commune se déploie à la limite nord de Paris, en Seine-Saint-Denis, et regroupe 9 communes et 450 000 habitants. Porteur d'un « cluster » audiovisuel et numérique de réputation internationale, il constate que la filière se nourrit d'un vivier d'emplois et d'expertises peu alignés sur le capital humain du territoire, et connaît des fragilités qui ont érodé sa base d'emplois depuis la crise de 2008.

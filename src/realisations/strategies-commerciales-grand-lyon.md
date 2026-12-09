@@ -7,7 +7,6 @@ annee: "2025-2029"
 localite: "Lyon (69)"
 partenaires: "A.I.D Observatoire"
 expertises:
-  - offre-accueil
   - programmation
 image: /assets/uploads/strategies-commerciales-grand-lyon.jpg
 credit: "Photo de Sylvain Gllm sur Unsplash"
