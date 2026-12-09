@@ -25,14 +25,14 @@ contexte: >-
   Aussi, le schéma fixera les espaces de développement d'activités et les conditions d’implantation des entreprises.
 
 
-  A cette fin, fair\[e]ici appuie la réflexion du service développement économique de la CAVBS au travers d'une posture d'AMO.
+  A cette fin, fair[e]ici appuie la réflexion du service développement économique de la CAVBS au travers d'une posture d'AMO.
 methodo: >-
-  L'intervention de fair\[e]ici a consisté à :
+  L'intervention de fair[e]ici a consisté à :
 
 
   * Réaliser un diagnostic territorial pour saisir les enjeux (évolutions socioéconomiques, approche par les moteurs du développement, …)
 
-  * Réaliser un inventaire des ZAE conforme avec la loi Climat & Résilience
+  * Réaliser un inventaire des ZAE conforme à la loi Climat & Résilience
 
   * Analyser le marché et projeter les besoins fonciers et immobiliers à horizon 2040
 

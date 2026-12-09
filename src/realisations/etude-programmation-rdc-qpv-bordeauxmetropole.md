@@ -21,9 +21,9 @@ contexte: >-
   Il s’agit d’intégrer des activités économiques dans le socle actuellement occupé par du logement. Ce projet s’inscrit dans le cadre de l’opération NPNRU signée en 2020 pour qualifier le QPV Palmer / Saraillère / 8 mai 45 / Dravemont (10 500 habitants).
 
 
-  La programmation d’une offre nouvelle répondra aux besoins des résidents et porteurs de projets (services, artisanat, ESS…) et contribuera par ailleurs à renouveller l'attractivité et l'image du quartier.
+  La programmation d’une offre nouvelle répondra aux besoins des résidents et porteurs de projets (services, artisanat, ESS…) et contribuera par ailleurs à renouveler l'attractivité et l'image du quartier.
 methodo: >-
-  L’intervention de fair\[e]ici a été mise en oeuvre selon les étapes suivantes
+  L’intervention de fair[e]ici a été mise en oeuvre selon les étapes suivantes
   :
 
 

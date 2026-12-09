@@ -11,7 +11,7 @@ partenaires: "Urban Projects"
 expertises:
   - programmation
 image: /assets/uploads/reutilisation-batiment-tdf-tramoyes-miribel-plateau.jpg
-credit: "fair[e]ici!"
+credit: "fair[e]ici"
 contexte: |-
   L'émetteur radio de Tramoyes (TéléDiffusion de France) n'est plus exploité depuis 2016. L'antenne de 220 m a été démontée fin 2023, laissant le champ libre à de nouveaux usages.
 

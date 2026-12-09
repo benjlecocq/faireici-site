@@ -10,7 +10,7 @@ localite: "Ambérieu-en-Bugey (01)"
 expertises:
   - programmation
 image: /assets/uploads/actualisation-programme-quartier-affaires-savoirs-plainedelain.jpg
-credit: "fair[e]ici!"
+credit: "fair[e]ici"
 contexte: |-
   Le site désaffecté des ex-Transports Cordier à Ambérieu-en-Bugey (environ 12 000 m² d'entrepôts sur 3 ha) doit être réaménagé pour accueillir le projet de « Quartier des affaires et des savoirs ».
 

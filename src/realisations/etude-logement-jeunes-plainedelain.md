@@ -12,7 +12,7 @@ expertises:
 image: /assets/uploads/norbert-levajsics-otj92kuxhls-unsplash.jpg
 contexte: >-
   La Communauté de Communes de la Plaine de l'Ain s'est engagée dans un vaste
-  programme de réhabilitation d'un ténement urbain proche de la gare
+  programme de réhabilitation d'un tènement urbain proche de la gare
   d'Ambérieu-en-Bugey afin d'y développer le Quartier des Affaires et des
   Savoirs. 
 
@@ -20,16 +20,16 @@ contexte: >-
   Sont notamment attendus :
 
 
-  * un lieu hybride accueillant de nombreuses fonctions économiques, pédagogiques et culturelles : plateaux techniques et salles de cours, espaces de travail privatifs ou partagés, fablab, brasserie, amphitéâtre, ...
+  * un lieu hybride accueillant de nombreuses fonctions économiques, pédagogiques et culturelles : plateaux techniques et salles de cours, espaces de travail privatifs ou partagés, fablab, brasserie, amphithéâtre, ...
 
   * un bâtiment tertiaire dédié à l'accueil d'organismes de formation
 
   * un parking à étages
 
 
-  Afin de compléter la programmation de cet ilot urbain, la CCPA a souhaité questionner l'opportunité et la faisabilité d'une offre de logement à destination des publics jeunes, notamment ceux à l'intersection de la formation et de l'emploi : apprentis, apprenants, étudiants, ...
+  Afin de compléter la programmation de cet îlot urbain, la CCPA a souhaité questionner l'opportunité et la faisabilité d'une offre de logement à destination des publics jeunes, notamment ceux à l'intersection de la formation et de l'emploi : apprentis, apprenants, étudiants, ...
 methodo: >-
-  La mission de fair\[e]ici a poursuivi plusieurs objectifs de manière itérative
+  La mission de fair[e]ici a poursuivi plusieurs objectifs de manière itérative
   :
 
 
@@ -39,7 +39,7 @@ methodo: >-
 
   * dimensionnement du projet au regard des besoins d'une part et des capacités foncières d'autre part
 
-  * modélisation économique et financière prévisionnelles en vue d'une aide à la décision
+  * modélisation économique et financière prévisionnelle en vue d'une aide à la décision
 
 
   Pour cela nous nous sommes appuyés sur :

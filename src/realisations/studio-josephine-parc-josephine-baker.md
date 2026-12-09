@@ -10,7 +10,7 @@ localite: Castelnaud-la-Chapelle (24)
 expertises:
   - programmation
 image: /assets/uploads/studio-josephine-parc-josephine-baker.jpg
-credit: Photo de Dordogne Libre
+credit: "Dordogne Libre"
 contexte: >-
   Le projet "studio Joséphine" porté par Sam Roblin et Rosemary Phillips vise à
   reprendre et à adapter les grands principes du projet que Joséphine Baker
@@ -22,7 +22,7 @@ contexte: >-
 
   Dans cette optique, le projet embarque des fonctions et briques programmatiques diversifiées et complémentaires : formation (dont école de codage), agro-agri (dont R&D agrobiotech, ...), tourisme, culture.
 methodo: >-
-  Spécialiste des volets liés au développement économique, fair\[e]ici a proposé
+  Spécialiste des volets liés au développement économique, fair[e]ici a proposé
   son appui pour calibrer en première approche la polarité formation et la
   polarité laboratoires / startups.
 

@@ -11,7 +11,7 @@ partenaires: Modaal
 expertises:
   - programmation
 image: /assets/uploads/ecole-de-production-nogent-le-rotrou.jpg
-credit: Photo Radio France / Charlotte Schuhmacher
+credit: "Radio France / Charlotte Schuhmacher"
 contexte: >-
   A la suite d'une étude préfigurant un campus industriel inter-territorial sur
   le territoire d'industrie de la vallée de l'Huisne, la ville de
@@ -24,7 +24,7 @@ contexte: >-
 
   Il contribue à répondre aux besoins de compétences des entreprises et propose une solution aux jeunes qui souhaitent se décaler du cursus académique.
 methodo: >-
-  Sur la base des éléments produits par Fair[e] Ici à l'échelle du TI de la
+  Sur la base des éléments produits par fair[e]ici à l'échelle du TI de la
   Vallée de l'Huisne, l'équipe a produit un rapport d'opportunité concernant une
   Ecole de Production axée usinage et conduite d'installation de production
   (CIP). Cette étude permet d'engager le processus de mise en œuvre d'un

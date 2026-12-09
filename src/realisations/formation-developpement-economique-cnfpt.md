@@ -11,7 +11,7 @@ localite: Lyon (69)
 expertises:
   - diversification
 image: /assets/uploads/formation.jpg
-credit: Photo de Kelly Sikkemasur sur Unsplash
+credit: "Kelly Sikkema sur Unsplash"
 contexte: >-
   Les objectifs de la formation sont les suivants :
 
@@ -26,7 +26,7 @@ contexte: >-
 
   * Comprendre les enjeux de développement économique de son territoire pour établir une stratégie et un plan d'actions adaptés.
 methodo: >-
-  Pendant 3 jours, fair\[e]ici intervient auprès de professionnel.les du
+  Pendant 3 jours, fair[e]ici intervient auprès de professionnel.les du
   développement économique en poste au sein de différents échelons de
   collectivités (villes, intercos, Régions, ...) pour partager un socle de
   connaissances théoriques, de méthodes opérationnelles et d'outils issus de son

@@ -24,9 +24,9 @@ contexte: >-
   * d'appréhender l'étendue et les limites actuelles et potentielles de la compétence économique eu égard aux enjeux identifiés d'une part et au bilan de la précédente mandature d'autre part.
 
 
-  Sur ces bases le séminaire doit permettre de poser les grandes orientations de la feuille de de route économique de la communauté d'agglomération pour le mandat.
+  Sur ces bases le séminaire doit permettre de poser les grandes orientations de la feuille de route économique de la communauté d'agglomération pour le mandat.
 methodo: >-
-  L'intervention de fair\[e]ici aux côtés d'AID a consisté à :
+  L'intervention de fair[e]ici aux côtés d'AID a consisté à :
 
 
   * élaborer un portrait de territoire problématisé, support introductif au séminaire

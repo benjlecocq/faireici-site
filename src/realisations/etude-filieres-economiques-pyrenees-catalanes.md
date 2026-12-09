@@ -30,7 +30,7 @@ contexte: >-
   Il s'agit de travailler à une adaptation du modèle économique afin de
   garantir la résilience du territoire et la pérennisation de ses emplois.
 methodo: >-
-  Fair[e] Ici accompagne la CC des Pyrénées Catalanes à l'appui de ces 3 étapes
+  fair[e]ici accompagne la CC des Pyrénées Catalanes à l'appui de ces 3 étapes
   complémentaires :
 
 

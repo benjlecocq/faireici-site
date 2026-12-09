@@ -10,7 +10,7 @@ localite: Le Port de la Réunion
 expertises:
   - ess
 image: /assets/uploads/hub-ess-port-reunion.jpg
-credit: Photo de Ville du Port de la Réunion
+credit: "Ville du Port de la Réunion"
 contexte: >-
   Connecter une logique d'insertion et d'emplois à un projet d'économie
   circulaire.
@@ -34,8 +34,8 @@ contexte: >-
 
   * les opportunités qu'offrent les 3 000 m² en termes d'exploitation (espaces de coworking, de formation, d'ateliers partagés, d'évènementiel…).
 methodo: >-
-  L'objectif de la Ville de Le Port est de définir les conditions de mise en
-  œuvre et de fonctionnement du hub ESS. Pour ce faire, Fair[e] Ici ! a procédé
+  L'objectif de la Ville du Port est de définir les conditions de mise en
+  œuvre et de fonctionnement du hub ESS. Pour ce faire, fair[e]ici a procédé
   de la façon suivante :
 
 

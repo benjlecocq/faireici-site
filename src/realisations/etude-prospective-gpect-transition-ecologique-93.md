@@ -12,17 +12,17 @@ partenaires: l'Institut Paris Région
 expertises:
   - diversification
 image: /assets/uploads/recyclerie.jpg
-credit: Photo de Luba Glazunovasur sur Unsplash
+credit: "Luba Glazunova sur Unsplash"
 contexte: >-
   La démarche de Gestion Prévisionnelle des Emplois et des Compétences
   Territoriale (GPEC-T) menée de concert à l'échelle des 4 Établissements
   Publics Territoriaux de la Seine-Saint-Denis (Plaine Commune, Est Ensemble,
-  Grand Paris Grand Est et Paris Terres d'Envol) avec le soutien du Conseil
+  Grand Paris Grand Est et Paris Terre d'Envol) avec le soutien du Conseil
   Départemental et l'appui de la DRIEETS s'inscrit dans une approche à plusieurs
   objectifs : 
 
 
-  * répondre à l'impératif national d'accélération de la transition écologique et faire de cette celle-ci un levier de transformation positive des territoires,
+  * répondre à l'impératif national d'accélération de la transition écologique et faire de celle-ci un levier de transformation positive des territoires,
 
   * faire de cette transition un levier de développement économique, générateur de compétitivité et de résilience des tissus économiques locaux,
 
@@ -39,10 +39,10 @@ methodo: >-
   sein des secteurs d’activité qui composent la filière transition écologique.
 
 
-  Le groupement composé de fair\[e]ici et de l'Institut Paris Région s'est ainsi mobilisé pour :
+  Le groupement composé de fair[e]ici et de l'Institut Paris Région s'est ainsi mobilisé pour :
 
 
-  * **Dresser un état des lieux qualifié :** capitalisation de la littérature récente, mise en perspective avec les feuilles de routes stratégiques des collectivités (PCAET, SPASER, ...), définition d'une nomenclature et élaboration d'un portrait statistique, campagne d'entretiens, enquête employeurs, ...
+  * **Dresser un état des lieux qualifié :** capitalisation de la littérature récente, mise en perspective avec les feuilles de route stratégiques des collectivités (PCAET, SPASER, ...), définition d'une nomenclature et élaboration d'un portrait statistique, campagne d'entretiens, enquête employeurs, ...
 
   * **Caractériser les enjeux et identifier les axes d'intervention prioritaires :** groupes de travail inter-directions au sein des EPT et du CD, groupes de travail inter-collectivités
 

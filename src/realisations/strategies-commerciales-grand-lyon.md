@@ -9,7 +9,7 @@ partenaires: "A.I.D Observatoire"
 expertises:
   - programmation
 image: /assets/uploads/strategies-commerciales-grand-lyon.jpg
-credit: "Photo de Sylvain Gllm sur Unsplash"
+credit: "Sylvain Gllm sur Unsplash"
 contexte: |-
   La Métropole de Lyon souhaite être accompagnée dans la mise en œuvre, à différentes échelles territoriales, de sa politique d'aménagement commercial.
 
@@ -19,7 +19,7 @@ methodo: |-
 
   * Etudes de programmation commerciale destinées à alimenter la définition et la mise en œuvre de projets urbains ;
   * Etudes d'impacts de projets sur le commerce local ;
-  * Définition de stratégie de renouvellement commercial et de diversification économique de zones commerciales périphériques ;
+  * Définition de stratégies de renouvellement commercial et de diversification économique de zones commerciales périphériques ;
   * Appui au Grand Lyon dans l'élaboration de stratégies territoriales en faveur du commerce, à l'échelle communale ou d'un regroupement de communes ;
   * Production de notes d'expertise argumentées ;
   * Appui aux chefs de projet Stratégie et urbanisme commercial et Commerce de proximité dans l'élaboration et la mise en œuvre de projets commerciaux ;

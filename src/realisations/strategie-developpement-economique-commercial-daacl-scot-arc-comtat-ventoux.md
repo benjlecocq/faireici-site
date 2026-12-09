@@ -12,7 +12,7 @@ partenaires: AID (mandataire)
 expertises:
   - diversification
 image: /assets/uploads/ventoux.jpg
-credit: Photo de Elvin Le Moignesur sur Unsplash
+credit: "Elvin Le Moigne sur Unsplash"
 contexte: >-
   Le Syndicat Mixte Comtat Ventoux engage la révision de son SCoT afin de le
   mettre en conformité avec l’ordonnance de juin 2020 relative à la
@@ -24,7 +24,7 @@ contexte: >-
 
   Dans ce contexte, la mission de stratégie économique et commerciale ne consiste pas à « refaire » un diagnostic généraliste, mais à produire un bloc spécialisé, précis et opérationnel, venant alimenter directement le PAS, le DOO et les annexes du SCoT, tout en sécurisant les écritures des orientations pour l’écriture du DAACL.
 methodo: >-
-  L'intervention de fair\[e]ici vise à apporter une expertise ciblée et une
+  L'intervention de fair[e]ici vise à apporter une expertise ciblée et une
   profondeur d'analyse sur certaines dimensions de la démarche :
 
 
@@ -35,5 +35,5 @@ methodo: >-
   * articulation entre développement économique et transition écologique, …
 
 
-  fair\[e]ici contribue ainsi au diagnostic (intégration de zooms spécifiques pour enrichir l’analyse économique, en particulier concernant les filières), à la stratégie (articulation entre aménagement économique et développement économique : dispositifs en faveur de l’entrepreneuriat, de l’emploi-formation, de la structuration de filières, …), et le bilan des actions engagées.
+  fair[e]ici contribue ainsi au diagnostic (intégration de zooms spécifiques pour enrichir l’analyse économique, en particulier concernant les filières), à la stratégie (articulation entre aménagement économique et développement économique : dispositifs en faveur de l’entrepreneuriat, de l’emploi-formation, de la structuration de filières, …), et au bilan des actions engagées.
 ---

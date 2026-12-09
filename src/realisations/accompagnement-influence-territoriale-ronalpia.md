@@ -31,7 +31,7 @@ contexte: >-
 
   C'est dans cette optique qu'elle a sélectionné l'association Ronalpia au sein de son programme "l'Atelier" (ex. accélérateur).
 methodo: >-
-  Le binôme composé de fair\[e]ici et Cérice Greze Conseil intervient au contact
+  Le binôme composé de fair[e]ici et Cérice Greze Conseil intervient au contact
   direct de l'équipe développement territorial de Ronalpia. L'approche se veut
   itérative et apprenante :
 
@@ -40,7 +40,7 @@ methodo: >-
 
   * **structuration stratégique :** benchmark et inspirations, entretiens complémentaires, atelier participatif, formalisation d'une note stratégique, création d'outils dédiés
 
-  * **épreuve de terrain :** échanges préparatoires en bilatéral, effet miroir sur les supports,  appui à la prise en main des outils, atelier de mise en situation (théâtre-forum), retours d'expérience a posteriori
+  * **épreuve de terrain :** échanges préparatoires en bilatéral, effet miroir sur les supports, appui à la prise en main des outils, atelier de mise en situation (théâtre-forum), retours d'expérience a posteriori
 
   * **consolidation et stratégie durable**
 ---

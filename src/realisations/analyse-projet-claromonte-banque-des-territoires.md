@@ -8,7 +8,7 @@ localite: "Clermont (60)"
 expertises:
   - programmation
 image: /assets/uploads/analyse-projet-claromonte-banque-des-territoires.jpg
-credit: "fair[e]ici!"
+credit: "fair[e]ici"
 contexte: |-
   Situé dans le cœur de ville de Clermont (Oise), à une heure de Paris, le projet Claromonte regroupe 4 maisons patrimoniales qui compteront après travaux 29 chambres pour 46 hôtes, 9 salles de réunion, 2 espaces de remise en forme et un restaurant destinés au marché MICE (tourisme d'affaires).
 

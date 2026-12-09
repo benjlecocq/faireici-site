@@ -12,7 +12,7 @@ partenaires: AID
 expertises:
   - diversification
 image: /assets/uploads/strategie-economique-gorges-ardeche.jpg
-credit: Photo de Sofia Asmi sur Pexels
+credit: "Sofia Asmi sur Pexels"
 contexte: >-
   Historiquement portée par son secteur touristique, la Communauté de communes
   des Gorges de l'Ardèche (CCGA) souhaite élaborer sa stratégie de développement
@@ -24,7 +24,7 @@ contexte: >-
 
   Enfin, cette stratégie doit à terme s'incarner dans le futur PLUi de la CCGA, actuellement en cours d'élaboration. Aussi, plusieurs zooms seront opérés, notamment sur les ZAE (Zones d'Activités Economiques) et le développement artisanal et commercial.
 methodo: >-
-  L'intervention de Fair[e] ici ! porte sur les points suivants :
+  L'intervention de fair[e]ici porte sur les points suivants :
 
 
   * Diagnostic économique territorial

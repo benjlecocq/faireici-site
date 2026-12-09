@@ -11,15 +11,15 @@ partenaires: "A.I.D et Alpicité"
 expertises:
   - offre-accueil
 image: /assets/uploads/schema-amenagement-economique-sud-corse.jpg
-credit: "Photo de l'office du tourisme de Porto-Vecchio"
+credit: "Office de tourisme de Porto-Vecchio"
 contexte: |-
   Engagée dans l'élaboration d'un SCoT valant PCAET, la CC du Sud Corse souhaite se doter d'un schéma stratégique de l'aménagement économique en vue de maîtriser son développement économique et commercial. Les objectifs sont de déterminer les leviers qui consolideront l'emploi local et feront émerger de nouvelles activités économiques.
 
   Dans ce cadre, il conviendra d'intégrer les enjeux liés à la très forte pression foncière (notamment due à l'activité touristique), à la préservation de l'environnement et de la biodiversité locale.
 
-  Pour cela, la stratégie économique du Sud Corse s'insèrera dans les orientations régionales (notamment le Plan d'Aménagement et de Développement Durable de la Corse) et affirmera des ambitions claires en termes de développement local soutenable.
+  Pour cela, la stratégie économique du Sud Corse s'insérera dans les orientations régionales (notamment le Plan d'Aménagement et de Développement Durable de la Corse) et affirmera des ambitions claires en termes de développement local soutenable.
 methodo: |-
-  L'intervention de Fair[e] ici s'appuie sur les étapes suivantes :
+  L'intervention de fair[e]ici s'appuie sur les étapes suivantes :
 
   * Production d'un diagnostic territorial (analyse socio-économique, étude de marché immobilier, prospective filières)
   * Formalisation d'un inventaire des ZAE

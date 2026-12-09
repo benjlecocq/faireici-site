@@ -11,7 +11,7 @@ partenaires: "Baptiste Garmy Conseil"
 expertises:
   - programmation
 image: /assets/uploads/reprogrammation-site-voiron-chartreuse-diffusion.jpg
-credit: "fair[e]ici!"
+credit: "fair[e]ici"
 contexte: |-
   Chartreuse Diffusion a engagé une réflexion sur la transformation des usages de son adresse voironnaise et sur l'adaptation de ses bâtiments.
 

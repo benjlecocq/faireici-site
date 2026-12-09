@@ -11,17 +11,17 @@ localite: Saint-Denis (93)
 expertises:
   - diversification
 image: /assets/uploads/prospective-emploi-numerique-plaine-commune.jpg
-credit: Photo de Arif Riyanto sur Unsplash
+credit: "Arif Riyanto sur Unsplash"
 contexte: >-
   La Maison de l'Emploi du territoire de Plaine Commune est engagée depuis 2017
   dans une démarche de GPEC Territoriale EDEC "Numérique" avec le soutien de la
   DRIEETS Île-de-France.
 
 
-  Pour aller plus loin et renouveler sa feuille de route, la MDE a confié à Fair[e] ici ! une démarche prospective visant à :
+  Pour aller plus loin et renouveler sa feuille de route, la MDE a confié à fair[e]ici une démarche prospective visant à :
 
 
-  * identifier les acteurs clés, dont les entreprises leader
+  * identifier les acteurs clés, dont les entreprises leaders
 
   * sonder et caractériser leurs besoins en matière de compétences et qualifications
 
@@ -29,7 +29,7 @@ contexte: >-
 
   * appréhender des pistes d'actions susceptibles de solutionner ces tensions
 methodo: >-
-  La mission de Fair[e] ici ! s'est structurée en 3 phases menées dans une
+  La mission de fair[e]ici s'est structurée en 3 phases menées dans une
   temporalité resserrée de 3 mois.
 
 

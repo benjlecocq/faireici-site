@@ -24,10 +24,10 @@ contexte: >-
 
   * un schéma d'accueil et d'accompagnement défini en 2018
 
-  * des partenariats (pôle Cosmétic Valley, dispositif Territoire d'Industrie...)
+  * des partenariats (pôle Cosmetic Valley, dispositif Territoire d'Industrie...)
 
 
-  Ces différentes briques ont permis de poser des fondations solides et d'engranger des succès en terme de création d'emplois et d'activités. 
+  Ces différentes briques ont permis de poser des fondations solides et d'engranger des succès en termes de création d'emplois et d'activités. 
 
 
   Chartres Métropole veut maintenant consolider son action et franchir de nouvelles étapes. C'est pourquoi elle souhaite construire une nouvelle stratégie d'innovation territoriale.
@@ -47,7 +47,7 @@ methodo: >-
   **Etape 2 : Co-construction de la stratégie** 
 
 
-  * Définition des objectifs à 5 ans et de latrajectoire de développement
+  * Définition des objectifs à 5 ans et de la trajectoire de développement
 
   * Définition des leviers stratégiques pour consolider l’écosystème Beauty Tech Chartres
 

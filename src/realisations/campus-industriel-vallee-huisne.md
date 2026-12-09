@@ -12,7 +12,7 @@ partenaires: Modaal
 expertises:
   - programmation
 image: /assets/uploads/campus-industriel-vallee-huisne.jpg
-credit: Photo de CC Val au Perche
+credit: "CC Val au Perche"
 contexte: >-
   Le Territoire d'industrie de la Vallée de l'Huisne (4 EPCI à cheval sur 3
   départements et 3 régions) se mobilise quant au développement de la formation
@@ -24,7 +24,7 @@ contexte: >-
 
   Pour ce faire, il s'agit d'une part de fédérer les acteurs et de créer du consensus autour « du besoin », et d'autre part, de déterminer les modalités opérationnelles de mise en œuvre d'un outil de type « campus multisite ».
 methodo: >-
-  L'intervention de Fair[e] Ici a consisté en 3 phases distinctes :
+  L'intervention de fair[e]ici a consisté en 3 phases distinctes :
 
 
   * Une définition du concept et du positionnement du campus (étude offre et demande, benchmark, atelier de coconstruction)

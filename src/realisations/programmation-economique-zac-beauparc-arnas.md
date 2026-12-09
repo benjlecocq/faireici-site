@@ -20,7 +20,7 @@ contexte: >-
 
   La raréfaction des opérations immobilières renforce l'exigence d'exemplarité dans les nouveaux projets à venir, en matière d'aménagement et de programmation. Dans cette optique, D2P Aménagement, en tant que concessionnaire de la ZAC, souhaite affiner le positionnement prix / potentiel marché et la future programmation économique des 120 000 m2 de constructions envisagés.
 methodo: >-
-  L'intervention de fair\[e]ici a consisté à :
+  L'intervention de fair[e]ici a consisté à :
 
 
   * Projections immobilières sur la base des volumes historiques consommés

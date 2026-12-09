@@ -11,7 +11,7 @@ partenaires: "AID Observatoire"
 expertises:
   - programmation
 image: /assets/uploads/polarite-loisirs-indoor-terre-valserhone.jpg
-credit: "Photo de Cottonbro Studio sur Pexels"
+credit: "Cottonbro Studio sur Pexels"
 contexte: |-
   Le projet de village des marques 'ALPES THE STYLE OUTLET' va générer de profonds bouleversements en matière de clientèle à l'échelle de Terre Valserhône. Ce projet va notamment générer un flux entrant de plus de 2,5 millions de visiteurs par an, appuyant fortement la visibilité du territoire.
 

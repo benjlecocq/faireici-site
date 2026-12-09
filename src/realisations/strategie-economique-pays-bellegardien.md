@@ -11,7 +11,7 @@ localite: Valserhône (Bellegarde-sur-Valserine, Châtillon-en-Michaille, Lancra
 expertises:
   - diversification
 image: /assets/uploads/strategie-economique-pays-bellegardien.jpg
-credit: Photo de Ville de Valserhône
+credit: "Ville de Valserhône"
 contexte: >-
   La CCPB souhaite actualiser sa stratégie de développement en particulier
   concernant deux volets spécifiques, la filière sport outdoor et l'économie
@@ -24,7 +24,7 @@ contexte: >-
 
   L'enjeu est de proposer un cadre d'actions opérationnel parfaitement approprié par les acteurs locaux.
 methodo: >-
-  L'intervention de Fair[e] Ici a consisté à :
+  L'intervention de fair[e]ici a consisté à :
 
 
   * Se réapproprier la stratégie de développement économique de la CCPB

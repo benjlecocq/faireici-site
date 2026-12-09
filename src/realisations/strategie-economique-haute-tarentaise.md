@@ -11,7 +11,7 @@ partenaires: "Alpicité"
 expertises:
   - diversification
 image: /assets/uploads/strategie-economique-haute-tarentaise.jpg
-credit: "Photo Ville de Bourg-Saint-Maurice-Les-Arcs"
+credit: "Ville de Bourg-Saint-Maurice-Les-Arcs"
 contexte: |-
   La Haute Tarentaise est un territoire rural, frontalier et de montagne dont l'économie, de tradition agricole puis industrielle (via le fort développement de l'hydroélectricité), s'est fortement spécialisée autour de la filière touristique, grâce notamment à la présence de 5 stations de ski au rayonnement international.
 
@@ -19,7 +19,7 @@ contexte: |-
 
   Cependant, le changement climatique s'impose à tous. Il invite à requestionner le modèle de développement et à engager un effort de diversification et d'annualisation de l'économie.
 
-  Fair[e] Ici appuie cette réflexion et formalise avec les équipes de la CC Haute Tarentaise la nouvelle stratégie de développement économique du territoire.
+  fair[e]ici appuie cette réflexion et formalise avec les équipes de la CC Haute Tarentaise la nouvelle stratégie de développement économique du territoire.
 methodo: |-
   **Tranche 1 - Elaboration de la stratégie économique territoriale**
 
