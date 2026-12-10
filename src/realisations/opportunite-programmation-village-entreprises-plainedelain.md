@@ -10,7 +10,7 @@ localite: "Ambronay (01)"
 expertises:
   - programmation
 image: /assets/uploads/opportunite-programmation-village-entreprises-plainedelain.jpg
-credit: "Fond © Google – annotations fair[e]ici"
+credit: "© Grégory Dubus"
 contexte: |-
   En réponse à une dynamique économique forte et à une rareté foncière qui contraint le développement et l'implantation des entreprises, la CC de la Plaine de l'Ain souhaite optimiser son offre territoriale. Elle entend proposer des produits fonciers et immobiliers économes en espace mais efficaces au regard des besoins des entreprises.
 

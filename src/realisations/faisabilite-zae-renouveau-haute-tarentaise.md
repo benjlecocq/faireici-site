@@ -11,7 +11,7 @@ partenaires: "Alpicité"
 expertises:
   - offre-accueil
 image: /assets/uploads/faisabilite-zae-renouveau-haute-tarentaise.jpg
-credit: "Ville de Bourg-Saint-Maurice"
+credit: "fair[e]ici"
 contexte: |-
   La CC Haute-Tarentaise s'interroge sur le développement de la zone du Renouveau, dernier foncier d'activité à aménager sur le territoire.
 

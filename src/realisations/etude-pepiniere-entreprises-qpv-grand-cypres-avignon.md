@@ -10,7 +10,7 @@ localite: "Avignon (84)"
 expertises:
   - ess
 image: /assets/uploads/etude-pepiniere-entreprises-qpv-grand-cypres-avignon.jpg
-credit: "© Google Earth"
+credit: "vaucluse-entreprises.com"
 contexte: |-
   La Ville d'Avignon disposait historiquement d'une offre d'accueil des entreprises au sein du Château de la Barbière. Sa fermeture amène la collectivité à envisager une offre de substitution et à faire évoluer son positionnement en matière d'appui aux acteurs économiques.
 

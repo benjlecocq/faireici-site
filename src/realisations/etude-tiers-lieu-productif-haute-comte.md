@@ -11,7 +11,7 @@ partenaires: "Hank (mandataire)"
 expertises:
   - programmation
 image: /assets/uploads/etude-tiers-lieu-productif-haute-comte.jpg
-credit: "Réseau Français des Fablabs"
+credit: "Jakub Zerzicki sur Pexels"
 contexte: |-
   En 2017, la CC Haute-Comté a mis en place un club d'entreprises, un FabLab et une offre de coworking. Elle dispose également d'un hôtel d'entreprises arrivé à saturation. Ces initiatives ont trouvé leur public, mais elles ont aussi mis en évidence des besoins non ou mal couverts.
 

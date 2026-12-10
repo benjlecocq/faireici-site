@@ -10,7 +10,7 @@ localite: "Blois (41)"
 expertises:
   - programmation
 image: /assets/uploads/amo-lieu-totem-innovation-cantine-poulain-blois.jpg
-credit: "Ville de Blois, N. Wietrich"
+credit: "Bloiscapitale.com"
 contexte: |-
   L'opportunité d'un lieu totem de l'innovation a été confirmée par une étude menée par fair[e]ici en 2022. Le projet sera implanté au sein de la « Cantine Poulain », bâtiment symbole de l'ancienne chocolaterie de Blois.
 
